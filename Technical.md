@@ -174,13 +174,13 @@ Automating the flow of moving documents from LocalDrive to Dynamics 365 could be
 ## Technical Architecture
 
 ### 1.) Approach1: Azure to Dynamics 365
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.001.jpeg](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.001-2ddf97d6-9914-4cc1-8f05-de1635fc7ba6.jpeg)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.001.jpeg](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.001-2ddf97d6-9914-4cc1-8f05-de1635fc7ba6.jpeg)</center>
 
 ### 2.) Approach2: Staging Entity in Dynamics CE to Dynamics 365
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.002.jpeg](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.002-eadf9ca0-afba-4f13-81cd-1418471537e5.jpeg)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.002.jpeg](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.002-eadf9ca0-afba-4f13-81cd-1418471537e5.jpeg)</center>
 
 ### 3.) Approach3: SharePoint to Dynamics 365
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.003.jpeg](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.003-c1675dd9-ecd2-4d1b-82aa-d2726ea8c165.jpeg)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.003.jpeg](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.003-c1675dd9-ecd2-4d1b-82aa-d2726ea8c165.jpeg)</center>
 
 <BR>
 
@@ -205,7 +205,7 @@ The bunch of documents and JSON metadata files will be available in a specific L
 </p>
 
 **JSON Metadata File Format**
-` `<center>![json.JPG](/.attachments/json-e9cb07fd-aa0a-4f10-98e6-096aee2aea70.JPG)/center>
+` `<center>![json.JPG](.attachments/json-e9cb07fd-aa0a-4f10-98e6-096aee2aea70.JPG)/center>
 
 <BR>
 
@@ -231,18 +231,18 @@ Using File Stream, files are pushed from local drive path to Azure Storage Conta
 **Navigating to Azure Storage Account and Container** 
 
 Once after logging in to the azure account, go to azure services and click on Storage accounts 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.005.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.005-e010c213-c612-4ac2-a153-1d2f66677cef.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.005.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.005-e010c213-c612-4ac2-a153-1d2f66677cef.png)</center>
 
 
 It will be navigated to storage accounts and here the storage account name of ours is “azurefunstoraged365”
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.006.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.006-446430aa-f4e6-4f04-8961-b7fc5c9112e8.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.006.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.006-446430aa-f4e6-4f04-8961-b7fc5c9112e8.png)</center>
 
 
 On click of the storage account, we should click on containers to choose our container name and where all the files moved from local drive will be shown there
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.007.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.007-1f5ef28d-bc6d-48e9-8182-4de70f470aa1.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.007.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.007-1f5ef28d-bc6d-48e9-8182-4de70f470aa1.png)</center>
 
 Under containers, the container name of ours if “files” and initially the container is empty 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.008.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.008-b17b7825-57af-4bf7-b8c7-34095517a914.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.008.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.008-b17b7825-57af-4bf7-b8c7-34095517a914.png)</center>
 `	
 
 **Application Working** 
@@ -250,7 +250,7 @@ Under containers, the container name of ours if “files” and initially the co
 1. Once the Console application is started, it will give us options to choose the approach 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  1 AzureBlob 2 Staging Entity 3 Sharepoint 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.009.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.009-ddc12d1e-f92a-455f-a895-1d25ee4131d5.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.009.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.009-ddc12d1e-f92a-455f-a895-1d25ee4131d5.png)</center>
 
 
 2. Here we will choose approach 1 by typing 1 and will ask whether to continue to movie files from local drive to azure or no 
@@ -258,20 +258,20 @@ Under containers, the container name of ours if “files” and initially the co
 We should either type ‘y’ or ‘N’
 
 If we type ‘N’, then 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.010.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.010-7e62a0a8-d9be-472d-bb5c-efa3d2d78458.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.010.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.010-7e62a0a8-d9be-472d-bb5c-efa3d2d78458.png)</center>
 
 If we type ‘y’, then 
 
 Command prompt will be closed and the files will be uploaded to the azure container and will add to the logs by mentioning the filenames which are added 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.011.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.011-552ec747-aa33-4953-984c-24ec875c21be.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.011.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.011-552ec747-aa33-4953-984c-24ec875c21be.png)</center>
 
 
 Log File contains
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.012.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.012-24d08d4b-e78d-457c-8d71-ad537dfa06cf.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.012.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.012-24d08d4b-e78d-457c-8d71-ad537dfa06cf.png)</center>
 
 
 If we try to upload files again, then the log looks like 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.013.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.013-de8362b3-8f03-4d31-9b86-fe77dfa8ae27.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.013.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.013-de8362b3-8f03-4d31-9b86-fe77dfa8ae27.png)</center>
 
 
 **Power Automate Flows** 
@@ -302,7 +302,7 @@ Connections for Azure and Dynamics365 will be given in the Connection References
 </ol>
 As per the application, the Storage Name is “azurefunstoraged365” and container name is “files”
 
-![A1.png](/.attachments/A1-720ab94e-0af5-42b1-bd29-9ed4134d944f.png)
+![A1.png](.attachments/A1-720ab94e-0af5-42b1-bd29-9ed4134d944f.png)
 
 <BR>
 
@@ -320,32 +320,32 @@ Connections for Dynamics365 is configured with AUTH Type(OAuth is used to connec
 1. Go to admin centre in Dynamics365 office. 
 
 1. Click on Azure Active Directory.
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.040.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.040-8dbec208-0606-4220-8759-3e4d925e9a5f.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.040.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.040-8dbec208-0606-4220-8759-3e4d925e9a5f.png)</center>
 
 1. Select App registrations 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.041.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.041-a69f590a-2487-4660-b1f6-e0900f669822.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.041.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.041-a69f590a-2487-4660-b1f6-e0900f669822.png)</center>
 
 1. This is how you can register an application , enter the name of the application and click on register button as shown below :
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.042.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.042-e1224295-9520-46a5-8299-c8811440bb14.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.042.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.042-e1224295-9520-46a5-8299-c8811440bb14.png)</center>
 
 
 1. Request API permissions to Dynamics 365
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.043.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.043-b506bc80-d4db-4558-a907-ff05033f348c.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.043.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.043-b506bc80-d4db-4558-a907-ff05033f348c.png)</center>
 
 1. Add permissions and grant admin consent 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.044.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.044-9c16f7df-2d9e-49ae-91dd-8520f6fb4a74.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.044.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.044-9c16f7df-2d9e-49ae-91dd-8520f6fb4a74.png)</center>
 
 
 1. Go to Manifest file and set the allowPublicClient to true.           
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.045.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.045-12fe4894-2355-46dd-be69-68661659c79c.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.045.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.045-12fe4894-2355-46dd-be69-68661659c79c.png)</center>
 
 
 1. Here we already created AttachmentMoverD365 app
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.046.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.046-a736ce02-9ed1-4131-a993-a703d0de4030.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.046.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.046-a736ce02-9ed1-4131-a993-a703d0de4030.png)</center>
 
 
 1. Once registered you will have the generated Application( Client) ID which will be used in console application. 
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.047.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.047-688c3f0d-594d-406a-b9bb-ef7de4240e66.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.047.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.047-688c3f0d-594d-406a-b9bb-ef7de4240e66.png)</center>
 
 
 SDKs used:
@@ -366,7 +366,7 @@ On the trigger of power automate flow, the notes will be retrieved from each rec
 
 
 **Diagrammatic View of the Flow:**
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.048.jpeg](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.048-567c929c-a5d7-434a-b3bc-765954fbf140.jpeg)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.048.jpeg](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.048-567c929c-a5d7-434a-b3bc-765954fbf140.jpeg)</center>
 
 
 **Connections for Dynamics365 will be given in the Connection References as mentioned below**:
@@ -389,7 +389,7 @@ SDK’s Used for SharePoint
 Used Console Application to move Local Drive Files to SharePoint Document Library
 
 Connection for SharePoint is configured in App.config as below:
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.049.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.049-b0d8532f-7a78-4cef-8a3b-696eaa756684.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.049.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.049-b0d8532f-7a78-4cef-8a3b-696eaa756684.png)</center>
 
 
 Using File Stream, files are pushed from local drive path to SharePoint Document Library 
@@ -397,7 +397,7 @@ Using File Stream, files are pushed from local drive path to SharePoint Document
 **Verify the documents uploaded in SharePoint Document Library**
 
 Navigate to SharePoint site URL with the credentials provided in APP.config and ensure the documents and metadata files reached SharePoint Document Library by the above step of executing the console application
-` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.050.png](/.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.050-7120c0e6-f927-4b71-8ae8-aa7fdf9a4160.png)</center>
+` `<center>![Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.050.png](.attachments/Aspose.Words.5bdf23a0-fa1a-411d-8b00-4757337c1d72.050-7120c0e6-f927-4b71-8ae8-aa7fdf9a4160.png)</center>
 
 **Power Automate Flows** 
 
@@ -421,5 +421,5 @@ Connections for SharePoint and Dynamics365 will be given in the Connection Refer
    </ol>
 </ol>
 
-![a3.png](/.attachments/a3-9f37d7a1-1961-48ac-ab3e-e4aeb819ee43.png)
+![a3.png](.attachments/a3-9f37d7a1-1961-48ac-ab3e-e4aeb819ee43.png)
 
