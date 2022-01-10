@@ -53,30 +53,6 @@ Integration Solutions for moving documents from LocalDrive to MS Dynamics 365
 
 # Documentation
 
-## Document Version
-
-Document Preparation
-
-|**Date**|**Version**|**Name**|**Role**|**Comments**|
-| :-: | :-: | :-: | :-: | :-: |
-|21.12.2021|0.1|Sowmya|Developer|Initial draft version – approach1|
-|21.12.2021|0.2|Saleha|Developer|Initial draft version– approach2|
-|27.12.2021|0.3|T K Sabapathy|Developer|Initial draft version– Merged|
-
-Document Review
-
-|**Date**|**Version**|**Name**|**Role**|**Comments**|
-| :-: | :-: | :-: | :-: | :-: |
-|27-12-2021|0.1|Surya.NV|    ||
-||||||
-
-Document Approval
-
-|**Date**|**Version**|**Name**|**Role**|**Comments**|
-| :-: | :-: | :-: | :-: | :-: |
-|27-12-2021|0.1|Appusamy.S|||
-||||||
-
 <BR>
 
 ## Document Purpose
